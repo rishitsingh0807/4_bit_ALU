@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+ALL 2048 TESTS PASSED
+$finish called at time : 2048 ns : File "C:/Users/Rishit Singh/vivado/2bitALU/2bitALU.srcs/sim_1/new/tb_alu_v3_auto.v" Line 79
